@@ -28,7 +28,7 @@
     "@keelson/skills": "workspace:*",
     "@keelson/workflows": "workspace:*",
     "@napi-rs/keyring": "2.1.2",
-    "hono": "^4.6.13",
+    "hono": "^5.0.2",
     "safe-regex2": "^5.1.1",
     "zod": "^4.4.3"
   },
